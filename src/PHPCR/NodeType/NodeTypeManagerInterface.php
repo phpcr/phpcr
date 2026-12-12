@@ -17,7 +17,7 @@ use Traversable;
  * The iterator is equivalent to <b>getAllNodeTypes()</b> returning a list of
  * all node types. The iterator keys are the node type names.
  *
- * @extends Traversable<NodeTypeInterface>
+ * @extends \Traversable<NodeTypeInterface>
  *
  * @license http://www.apache.org/licenses Apache License Version 2.0, January 2004
  * @license http://opensource.org/licenses/MIT MIT License

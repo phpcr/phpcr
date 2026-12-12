@@ -21,7 +21,7 @@ use Traversable;
  * a list of all child nodes. Keys are the child node names, values the node
  * instances.
  *
- * @extends Traversable<string, NodeInterface>
+ * @extends \Traversable<string, NodeInterface>
  *
  * @license http://www.apache.org/licenses Apache License Version 2.0, January 2004
  * @license http://opensource.org/licenses/MIT MIT License

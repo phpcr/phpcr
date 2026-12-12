@@ -20,7 +20,7 @@ use Traversable;
  * The iterator lets you iterate over all namespaces, with the prefixes as keys
  * and corresponding url as value.
  *
- * @extends Traversable<string, string>
+ * @extends \Traversable<string, string>
  *
  * @license http://www.apache.org/licenses Apache License Version 2.0, January 2004
  * @license http://opensource.org/licenses/MIT MIT License

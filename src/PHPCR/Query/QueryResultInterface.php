@@ -19,7 +19,7 @@ use Traversable;
  * single selector, you can either do foreach on getNodes or call getNode on the
  * rows.
  *
- * @extends Traversable<RowInterface>
+ * @extends \Traversable<RowInterface>
  *
  * @license http://www.apache.org/licenses Apache License Version 2.0, January 2004
  * @license http://opensource.org/licenses/MIT MIT License

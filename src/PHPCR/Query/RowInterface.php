@@ -16,7 +16,7 @@ use Traversable;
  * The iterator is similar to <b>getValues()</b> with keys being the column
  * names and the values the corresponding entry in that column for this row.
  *
- * @extends Traversable<string, mixed>
+ * @extends \Traversable<string, mixed>
  *
  * @license http://www.apache.org/licenses Apache License Version 2.0, January 2004
  * @license http://opensource.org/licenses/MIT MIT License

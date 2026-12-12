@@ -146,17 +146,17 @@ final class OnParentVersionAction
     public static function nameFromValue($action)
     {
         switch ((int) $action) {
-            case self::COPY :
+            case self::COPY:
                 return self::ACTIONNAME_COPY;
-            case self::VERSION :
+            case self::VERSION:
                 return self::ACTIONNAME_VERSION;
-            case self::INITIALIZE :
+            case self::INITIALIZE:
                 return self::ACTIONNAME_INITIALIZE;
-            case self::COMPUTE :
+            case self::COMPUTE:
                 return self::ACTIONNAME_COMPUTE;
-            case self::IGNORE :
+            case self::IGNORE:
                 return self::ACTIONNAME_IGNORE;
-            case self::ABORT :
+            case self::ABORT:
                 return self::ACTIONNAME_ABORT;
             default:
                 throw new \InvalidArgumentException("Unknown action ($action) given.", 1257170242);
@@ -178,17 +178,17 @@ final class OnParentVersionAction
     public static function valueFromName($name)
     {
         switch ($name) {
-            case self::ACTIONNAME_COPY :
+            case self::ACTIONNAME_COPY:
                 return self::COPY;
-            case self::ACTIONNAME_VERSION :
+            case self::ACTIONNAME_VERSION:
                 return self::VERSION;
-            case self::ACTIONNAME_INITIALIZE :
+            case self::ACTIONNAME_INITIALIZE:
                 return self::INITIALIZE;
-            case self::ACTIONNAME_COMPUTE :
+            case self::ACTIONNAME_COMPUTE:
                 return self::COMPUTE;
-            case self::ACTIONNAME_IGNORE :
+            case self::ACTIONNAME_IGNORE:
                 return self::IGNORE;
-            case self::ACTIONNAME_ABORT :
+            case self::ACTIONNAME_ABORT:
                 return self::ABORT;
             default:
                 throw new \InvalidArgumentException("Unknown name ($name) given.", 1257170243);

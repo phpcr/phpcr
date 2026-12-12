@@ -226,31 +226,31 @@ final class PropertyType
     public static function nameFromValue($type)
     {
         switch ((int) $type) {
-            case self::UNDEFINED :
+            case self::UNDEFINED:
                 return self::TYPENAME_UNDEFINED;
-            case self::STRING :
+            case self::STRING:
                 return self::TYPENAME_STRING;
-            case self::BINARY :
+            case self::BINARY:
                 return self::TYPENAME_BINARY;
-            case self::BOOLEAN :
+            case self::BOOLEAN:
                 return self::TYPENAME_BOOLEAN;
-            case self::LONG :
+            case self::LONG:
                 return self::TYPENAME_LONG;
-            case self::DOUBLE :
+            case self::DOUBLE:
                 return self::TYPENAME_DOUBLE;
-            case self::DECIMAL :
+            case self::DECIMAL:
                 return self::TYPENAME_DECIMAL;
-            case self::DATE :
+            case self::DATE:
                 return self::TYPENAME_DATE;
-            case self::NAME :
+            case self::NAME:
                 return self::TYPENAME_NAME;
-            case self::PATH :
+            case self::PATH:
                 return self::TYPENAME_PATH;
-            case self::REFERENCE :
+            case self::REFERENCE:
                 return self::TYPENAME_REFERENCE;
-            case self::WEAKREFERENCE :
+            case self::WEAKREFERENCE:
                 return self::TYPENAME_WEAKREFERENCE;
-            case self::URI :
+            case self::URI:
                 return self::TYPENAME_URI;
             default:
                 throw new \InvalidArgumentException("Unknown type ($type) given.");
